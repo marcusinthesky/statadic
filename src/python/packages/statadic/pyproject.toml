@@ -61,7 +61,7 @@ dev = [
   "seaborn>=0.13.0",
   "pytest-testmon",
   # JAX's bounded persistent compilation cache requires a file lock.
-  "filelock>=4.2,<5",
+  "filelock>=4.3.0,<5",
   "deptry",
   "beartype>=0.22.9",
   "hypothesis>=6.164.0",
