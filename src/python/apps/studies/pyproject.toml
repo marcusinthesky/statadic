@@ -9,7 +9,7 @@ dependencies = ["statadic", "statadic-evidence", "numpy>=2,<3", "jax[cpu]>=0.11,
 statadic-studies = "statadic_studies.cli:main"
 
 [dependency-groups]
-dev = ["pytest==8.4.2", "ruff>=0.16,<0.17"]
+dev = ["pytest==9.0.3", "ruff>=0.16,<0.17"]
 
 [tool.uv.sources]
 statadic = { workspace = true }
