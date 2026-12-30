@@ -23,7 +23,7 @@ dependencies = [
 [project.optional-dependencies]
 # Host table preparation is optional; numerical workflows remain array based.
 # polars <1.3 frames fail the table input contract.
-data = ["polars>=1.3,<3", "pyarrow>=24.0,<27"]
+data = ["polars>=1.3,<3", "pyarrow>=26.0.1,<27"]
 # Lowest releases with wheels for each supported CPython.
 plot = [
   "matplotlib>=3.9.2,<4; python_version < '3.14'",
@@ -74,7 +74,7 @@ dev = [
   # Exercise/type-check the shipped optional table adapter in standalone dev.
   # These remain optional extras in the runtime wheel.
   "polars>=1.3,<3",
-  "pyarrow>=24.0,<27",
+  "pyarrow>=26.0.1,<27",
 ]
 # Resource monitoring is serial and opt-in; keep its auto-loaded plugin out of
 # ordinary parallel test environments.
